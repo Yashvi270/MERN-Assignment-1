@@ -1,0 +1,10 @@
+{
+  "name": "@yashvi20_/my-first-calc",
+  "version": "1.0.0",
+  "description": "Simple calculator package",
+  "main": "index.js",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

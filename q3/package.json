@@ -1,0 +1,9 @@
+{
+  "name": "domain-chatbot",
+  "version": "1.0.0",
+  "description": "Domain Specific Chatbot using Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "yashvi20_q8_scripts",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "dev": "node app.js",
+    "hello": "echo Hello Yashvi!",
+    "calc": "node app.js"
+  }
+}

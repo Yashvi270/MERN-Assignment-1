@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <title>Hello NodeJS Page</title>
+    </head>
+    <body>
+        <p id="result"></p>
+        <script>
+            fetch("/gethello")
+            .then(Response => Response.text())
+            .then(data => {
+                document.getElementById('result').innerHTML=data
+            })
+        </script>
+    </body>
+</html>
